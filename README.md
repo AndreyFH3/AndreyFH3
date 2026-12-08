@@ -1,42 +1,35 @@
-# 👋 Hi, I'm Andrey
+# Привет, я Андрей Лихницкий 👋
 
-🎮 **Unity Developer** | 💡 **C# Enthusiast** | 🚀 **Indie Game Creator**
+**Unity / C# разработчик · Мобильные и WebGL-игры**
 
-I love technology and game development. I'm growing as a Unity developer, studying architecture, DI, asynchronous programming, and meta-gameplay.
-I'm always experimenting with new approaches to make my projects cleaner, more flexible, and more interesting.
+Разрабатываю игровые системы, интерфейсы и инструменты для геймдизайнеров. Больше трёх лет работал над коммерческими проектами на Unity, участвовал в софт-лонче **Gravity Guardians** на Android и iOS и самостоятельно выпустил две WebGL-игры.
 
----
+## Коммерческий опыт
 
-### 🧰 My Stack
+### Gravity Guardians · IceLavaRock
 
-- Unity
-- C#
-- Zenject (DI)
-- UniTask (async/await)
-- UI Systems
-- DOTween / DOTween PRO
-- Addressables
-- Git
+Мобильный автобаттлер, над которым я работал в команде из двух разработчиков.
 
-**Additionally:**
+- Разработал квесты, эволюцию героев и дерево технологий. Реализовал клиентскую и серверную логику кланов, таблиц лидеров и облачных сохранений.
+- Переработал онбординг, добавил A/B-тестирование и сделал инструмент для Unity Editor, с которым геймдизайнеры могут самостоятельно обновлять туториалы.
+- Сократил размер сборки примерно с 200 до 170 МБ с помощью Addressables и сжатия ассетов.
 
-- Photoshop / Illustrator (basics)
-- Blender (basics)
-- After Effects
+[App Store](https://apps.apple.com/us/app/id6593686824) · [Google Play](https://play.google.com/store/apps/details?id=com.icelavarock.GravityGuardians)
 
----
+## Инди-игры и прототипы на Unity
 
-### 📦 My Projects
+| Проект | Что я сделал |
+| --- | --- |
+| **Cozy Clicker** | Соло-игра для WebGL, выпущенная на Яндекс Играх. Реализовал более 15 систем на Zenject и MVP, включая престиж, задания и офлайн-доход. Подключил облачные сохранения, рекламу за награду и восстановление незавершённых покупок. [Код](https://github.com/AndreyFH3/BadBoyClicker) · [Играть](https://yandex.ru/games/app/uiutnyi-kliker-551383) |
+| **TheCarGame** | Выпущенная браузерная аркадная гонка с заездами на время, очками за дрифт и прокачкой машин в гараже. Реализовал импорт и экспорт трасс в JSON и подключил GamePush для профилей игроков и рекламы за награду. [Код](https://github.com/AndreyFH3/TheCarGame) |
+| **Tower Defence Lite** | 2D-демо в жанре tower defence с волнами врагов, улучшением башен и прогрессом по миссиям. Использовал фабрики Zenject и конфигурации ScriptableObject для настройки баланса. Проверил сборку для Windows. [Код](https://github.com/AndreyFH3/TowerDefence) |
+| **OverDrive** | Прототип гонки на Unity. Вынес правила заезда в чистый C#, настроил зависимости сцен через Zenject и загрузку превью машин через Addressables. [Код](https://github.com/AndreyFH3/OverDrive) |
 
-🏰 **[Cat Clicket](https://github.com/AndreyFH3/BadBoyClicker)** — Full Cycle Game Development for Yandex Games. AI used as helper. Game in release. [Click to open](https://yandex.ru/games/app/uiutnyi-kliker-551383)
+## Технологии
 
-**Commercial Projects**
+**Unity · C# · Git**  
+uGUI · DOTween · UniTask · Zenject · Addressables · ScriptableObjects  
+PlayFab · Azure Functions · REST API · Firebase Analytics · Crashlytics
+ASP.NET · DOCKER · EF Core
 
-⚛️ **Gravity Guardians** — [App Store](https://apps.apple.com/us/app/gg-idle-rpg-%D0%B8%D0%B3%D1%80%D1%8B-%D0%B8-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5/id6593686824) / [Play Market](https://play.google.com/store/apps/details?id=com.icelavarock.GravityGuardians&pcampaignid=web_share) — 
-- Designed and implemented gameplay systems using C# and Unity architecture principles.
-- Created data-driven solutions using ScriptableObjects to make game content flexible and easily configurable.
-- Developed UI systems, animations, and interactive elements to improve player experience.
-- Worked on localization pipelines and content management for multilingual support.
-- Integrated and maintained save/load systems and player progression logic.
-- Structured and processed game data to support scalable content creation.
-- Debugged, optimized, and refined systems throughout development.
+[Telegram](https://t.me/andreyfh3)
